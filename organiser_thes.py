@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
-from bs4 import BeautifulSoup
+
 
 TYPES = {"green_tea": "Thé vert", "black_tea": "Thé noir", "white_tea": "Thé blanc",
          "oolong_tea": "Oolong", "pu_erh": "Pu Erh", "dark_tea": "Thé sombre",
